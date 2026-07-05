@@ -1,0 +1,1 @@
+export 'package:sanbercode_71_final_project/infrastructure/navigation/bindings/controllers/home.controller.binding.dart'; 
